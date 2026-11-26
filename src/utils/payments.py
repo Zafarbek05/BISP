@@ -1,6 +1,5 @@
 import base64
-import json
-
+h b 
 # Placeholder credentials (for demonstration)
 CLICK_SERVICE_ID = "12345"
 CLICK_MERCHANT_ID = "67890"

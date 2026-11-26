@@ -1,9 +1,10 @@
-import os
 import argparse
 import json
-import urllib.request
+import os
 import urllib.error
-from typing import Any, Dict, List, Optional, Tuple
+import urllib.request
+from typing import Any, Dict
+
 import numpy as np
 from dotenv import load_dotenv, find_dotenv
 
